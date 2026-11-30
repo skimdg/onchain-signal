@@ -1,6 +1,6 @@
 {
   "cycleZone": "하락장(20~40)",
-  "cycleScore": 27,
+  "cycleScore": 29,
   "zones": {
     "fg": "극도공포",
     "mvrv": "저평가",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 59906,
-  "fg": 11,
+  "btcPrice": 60361,
+  "fg": 19,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-11-29T21:22:58.500Z"
+  "updatedAt": "2026-11-30T02:46:46.434Z"
 }
