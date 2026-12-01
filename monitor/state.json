@@ -1,6 +1,6 @@
 {
   "cycleZone": "하락장(20~40)",
-  "cycleScore": 29,
+  "cycleScore": 27,
   "zones": {
     "fg": "극도공포",
     "mvrv": "저평가",
@@ -13,7 +13,7 @@
     "reserveRisk": "강력매수",
     "utxo1m": "건전",
     "utxo7yr": "정상",
-    "etfFlow": "순유출"
+    "etfFlow": "강유출(기관매도)"
   },
   "analysts": {
     "dancoininvestor": {
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 59317,
-  "fg": 19,
+  "btcPrice": 60247,
+  "fg": 12,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-11-30T12:28:52.291Z"
+  "updatedAt": "2026-12-01T02:52:03.189Z"
 }
