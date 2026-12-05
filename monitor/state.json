@@ -8,7 +8,7 @@
     "sopr": "손익분기",
     "funding": "중립",
     "puell": "저평가",
-    "lthSopr": "LTH항복",
+    "lthSopr": "초기상승",
     "sthSopr": "손익분기",
     "reserveRisk": "강력매수",
     "utxo1m": "강HODL",
@@ -61,8 +61,8 @@
       "stance": "중립"
     },
     "alexkruger": {
-      "bullPct": 50,
-      "stance": "중립"
+      "bullPct": 10,
+      "stance": "약세"
     },
     "crypnuevo": {
       "bullPct": 90,
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 43885,
+  "btcPrice": 45210,
   "fg": 9,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-05T01:05:49.626Z"
+  "updatedAt": "2026-12-05T08:58:31.021Z"
 }
