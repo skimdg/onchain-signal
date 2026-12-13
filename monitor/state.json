@@ -5,15 +5,15 @@
     "fg": "극도공포",
     "mvrv": "저평가",
     "nupl": "항복(Capitulation)",
-    "sopr": "손익분기",
+    "sopr": "패닉매도",
     "funding": "중립",
     "puell": "저평가",
     "lthSopr": "LTH항복",
-    "sthSopr": "손익분기",
+    "sthSopr": "STH패닉",
     "reserveRisk": "강력매수",
     "utxo1m": "강HODL",
     "utxo7yr": "정상",
-    "etfFlow": "강유입(기관매수)"
+    "etfFlow": "유입(기관매수)"
   },
   "analysts": {
     "dancoininvestor": {
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 47650,
+  "btcPrice": 47884,
   "fg": 7,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-12T10:37:44.545Z"
+  "updatedAt": "2026-12-13T02:17:17.866Z"
 }
