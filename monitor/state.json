@@ -6,9 +6,9 @@
     "mvrv": "저평가",
     "nupl": "항복(Capitulation)",
     "sopr": "손익분기",
-    "funding": "중립",
+    "funding": "약베어",
     "puell": "저평가",
-    "lthSopr": "LTH손실",
+    "lthSopr": "LTH항복",
     "sthSopr": "손익분기",
     "reserveRisk": "강력매수",
     "utxo1m": "강HODL",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 47511,
-  "fg": 6,
+  "btcPrice": 45507,
+  "fg": 5,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-14T06:34:24.941Z"
+  "updatedAt": "2026-12-15T02:39:13.716Z"
 }
