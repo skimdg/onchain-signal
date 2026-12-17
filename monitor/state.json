@@ -8,7 +8,7 @@
     "sopr": "손익분기",
     "funding": "약베어",
     "puell": "저평가",
-    "lthSopr": "LTH항복",
+    "lthSopr": "초기상승",
     "sthSopr": "손익분기",
     "reserveRisk": "강력매수",
     "utxo1m": "건전",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 44333,
+  "btcPrice": 45090,
   "fg": 8,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-17T01:02:32.445Z"
+  "updatedAt": "2026-12-17T07:11:22.156Z"
 }
