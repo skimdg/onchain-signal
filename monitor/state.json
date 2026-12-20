@@ -13,7 +13,7 @@
     "reserveRisk": "강력매수",
     "utxo1m": "보통",
     "utxo7yr": "정상",
-    "etfFlow": "강유출(기관매도)"
+    "etfFlow": "순유출"
   },
   "analysts": {
     "dancoininvestor": {
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 47070,
+  "btcPrice": 46747,
   "fg": 13,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-20T13:16:40.318Z"
+  "updatedAt": "2026-12-20T17:51:31.631Z"
 }
