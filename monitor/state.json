@@ -5,7 +5,7 @@
     "fg": "극도공포",
     "mvrv": "저평가",
     "nupl": "항복(Capitulation)",
-    "sopr": "패닉매도",
+    "sopr": "손익분기",
     "funding": "약베어",
     "puell": "저평가",
     "lthSopr": "LTH항복",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 46411,
-  "fg": 13,
+  "btcPrice": 45524,
+  "fg": 14,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-20T23:59:02.990Z"
+  "updatedAt": "2026-12-21T03:54:51.653Z"
 }
