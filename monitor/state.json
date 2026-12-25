@@ -11,9 +11,9 @@
     "lthSopr": "LTH손실",
     "sthSopr": "손익분기",
     "reserveRisk": "강력매수",
-    "utxo1m": "보통",
+    "utxo1m": "과열",
     "utxo7yr": "정상",
-    "etfFlow": "순유출"
+    "etfFlow": "중립"
   },
   "analysts": {
     "dancoininvestor": {
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 50341,
+  "btcPrice": 49431,
   "fg": 15,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-25T12:43:12.965Z"
+  "updatedAt": "2026-12-25T19:00:44.861Z"
 }
