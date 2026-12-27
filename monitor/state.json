@@ -5,10 +5,10 @@
     "fg": "극도공포",
     "mvrv": "저평가",
     "nupl": "항복(Capitulation)",
-    "sopr": "손익분기",
+    "sopr": "건전이익실현",
     "funding": "중립",
     "puell": "저평가",
-    "lthSopr": "LTH항복",
+    "lthSopr": "후기경고",
     "sthSopr": "손익분기",
     "reserveRisk": "강력매수",
     "utxo1m": "과열",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 49302,
-  "fg": 15,
+  "btcPrice": 49165,
+  "fg": 16,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-26T23:10:30.835Z"
+  "updatedAt": "2026-12-27T02:30:59.791Z"
 }
