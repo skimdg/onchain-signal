@@ -1,15 +1,15 @@
 {
-  "cycleZone": "바닥권(0~20)",
-  "cycleScore": 16,
+  "cycleZone": "하락장(20~40)",
+  "cycleScore": 22,
   "zones": {
     "fg": "극도공포",
     "mvrv": "저평가",
     "nupl": "항복(Capitulation)",
-    "sopr": "패닉매도",
+    "sopr": "손익분기",
     "funding": "중립",
     "puell": "저평가",
     "lthSopr": "LTH항복",
-    "sthSopr": "손익분기",
+    "sthSopr": "건전",
     "reserveRisk": "강력매수",
     "utxo1m": "과열",
     "utxo7yr": "정상",
@@ -77,9 +77,9 @@
       "stance": "강세"
     }
   },
-  "btcPrice": 49673,
-  "fg": 10,
+  "btcPrice": 50802,
+  "fg": 19,
   "lastMorningDate": null,
   "lastEveningDate": null,
-  "updatedAt": "2026-12-30T22:51:37.992Z"
+  "updatedAt": "2026-12-31T03:11:40.745Z"
 }
